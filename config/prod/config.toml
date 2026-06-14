@@ -1,0 +1,33 @@
+[postgres]
+USER = "postgres"
+PASSWORD = ""
+DB = "openarg_db"
+HOST = "localhost"  # Override via DATABASE_URL env var in production
+PORT = 5432
+DRIVER = "psycopg"
+
+[sqla]
+ECHO = false
+ECHO_POOL = false
+POOL_SIZE = 20
+MAX_OVERFLOW = 10
+
+[security]
+JWT_SECRET_KEY = ""
+JWT_ALGORITHM = "HS256"
+ACCESS_TOKEN_EXPIRE_MINUTES = 60
+REFRESH_TOKEN_EXPIRE_DAYS = 7
+
+[logs]
+LEVEL = "INFO"
+
+[agents]
+EMBEDDING_MODEL = "gemini-embedding-001"
+EMBEDDING_DIMENSIONS = 768
+MAX_CONCURRENT_COLLECTORS = 5
+SANDBOX_TIMEOUT_SECONDS = 30
+
+[scraper]
+DATOS_GOB_AR_BASE_URL = "https://datos.gob.ar/api/3/action"
+CABA_BASE_URL = "https://data.buenosaires.gob.ar/api/3/action"
+SCRAPE_INTERVAL_HOURS = 24
